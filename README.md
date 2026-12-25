@@ -1,6 +1,6 @@
 # DeepSeekFloat
 
-> 把 DeepSeek 的余额和用量，放在桌面上一直看得见。
+> 把 DeepSeek 的余额和用量，放在macOS桌面上一直看得见。
 >
 > 输入 API Key 看余额；再补一个平台令牌，就能看到 token 用量、缓存命中率和分模型明细。
 
